@@ -81,7 +81,7 @@ Describe any risks that you see for this project, and how they will be track and
 ZeroWaste will assume that the project will be in compliance with any laws or regulations and that we wont need to get licenses or permits to operate. 
 
 ##### Cost Constraints: 
-ZeroWaste will assume that all costs incurred by restaurants for using our product, food deliveries, 
+ZeroWaste will assume that all costs incurred by restaurants for using our product, food deliveries, or any external costs required to scale this project will not be a concern.
 
 ##### User Engagement: 
 ZeroWaste will assume that initially, there will be few restaurants and shelter users. The initial focus of our solution will be to deliver a working prototype that can demonstrate core functionality. 
