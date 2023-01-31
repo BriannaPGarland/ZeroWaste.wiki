@@ -33,7 +33,8 @@ Status meetings are meetings where the project manager and/or project leader rep
 
 ## Timeline and Milestones
 
-Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
+The duration of this project is the length of the semester. Meaning we will have approximately 14 weeks to complete it. Below is a projected timeline for those 14 weeks. We only have the first few weeks at the moment but this will get updated and have a fully estimated timeline soon. 
+
 
 ## Risks
 Describe any risks that you see for this project, and how they will be track and monitored.
