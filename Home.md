@@ -34,7 +34,23 @@ Status meetings are meetings where the project manager and/or project leader rep
 ## Timeline and Milestones
 
 The duration of this project is the length of the semester. Meaning we will have approximately 14 weeks to complete it. Below is a projected timeline for those 14 weeks. We only have the first few weeks at the moment but this will get updated and have a fully estimated timeline soon. 
-
+# Project Timeline 
+| Week    | Milestones to be completed                                        |
+|---------|-------------------------------------------------------------------|
+| Week 1  |                                                                   |
+| Week 2  |                                                                   |
+| Week 3  |                                                                   |
+| Week 4  |                                                                   |
+| Week 5  |                                                                   |
+| Week 6  |                                                                   |
+| Week 7  |                                                                   |
+| Week 8  |                                                                   |
+| Week 9  |                                                                   |
+| Week 10 |                                                                   |
+| Week 11 |                                                                   |
+| Week 12 |                                                                   |
+| Week 13 |                                                                   |
+| Week 14 |                                                                   |
 
 ## Risks
 Describe any risks that you see for this project, and how they will be track and monitored.
