@@ -8,9 +8,14 @@ The success of this project will be measured by how much food waste was prevente
 
 The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
-- Project Lead: Brianna Garland 
-- Back End Developer, Database : Siddhantkumar Sunil Maske , Femi Fagbewesa
-- Front End: Brianna Garland
+- Project Lead/Project Manager: Brianna Garland 
+- Backend Developers: Siddhantkumar Sunil Maske , Femi Fagbewesa, Shivrank Srivastava
+- Frontend Developers: Brianna Garland & Shivrank Srivastava
+- DevOps lead: Brianna Garland & Femi Fagbewesa
+- Test Lead: Femi Fagbewesa
+- UX Designer: Brianna Garland 
+- Risk Management: Shivrank Srivastava & Siddhantkumar Sunil Maske
+- Requirements Engineer: Femi Fagbewesa 
 
 
 ## Communications Plan
