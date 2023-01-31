@@ -73,9 +73,9 @@ The duration of this project is the length of the semester. Meaning we will have
 | Week 13 |                                                                   |
 | Week 14 |                                                                   |
 
-## Risks
+# Risks
 Describe any risks that you see for this project, and how they will be track and monitored.
 
-## Assumptions 
+# Assumptions 
 State any assumptions you have about this project.
 
