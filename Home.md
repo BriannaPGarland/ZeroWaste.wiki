@@ -74,7 +74,19 @@ The duration of this project is the length of the semester. Meaning we will have
 | Week 14 |                                                                   |
 
 # Risks
-Describe any risks that you see for this project, and how they will be track and monitored.
+There are several risks associated with developing and implementing ZeroWaste:
+
+1. Technical issues: The system may face technical issues such as software bugs, compatibility issues with hardware or software, data loss, or security breaches, which can negatively impact the functioning of the system.
+
+2. User adoption: Restaurants and food service businesses may not fully embrace the system, or may not know how to use it effectively, which can result in incorrect data and decreased efficiency.
+
+3. Data accuracy: The system relies on accurate data input, and manual errors or mistakes can lead to incorrect inventory levels and waste estimations.
+
+4. Integration with existing systems: If the food inventory management system needs to be integrated with other existing systems, it could cause compatibility issues, data loss, or operational problems.
+
+5. Cost: The development and implementation of the system can be costly, and ongoing maintenance and updates can also add to the expenses.
+
+6. Regulation and compliance: The system may need to comply with various regulations and industry standards, which can be a challenge to implement and enforce.
 
 # Assumptions 
 ##### Legal and Regulatory Compliance: 
