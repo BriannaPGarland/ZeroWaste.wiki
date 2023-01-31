@@ -1,12 +1,20 @@
 ## Project Overview
 An Application that functions as a food inventory management system. The goal of this application would be to keep track of food intake and outtake in order to ensure that the food is consumed or donated before it expires. The application would have recipe sections as well as estimators for the restaurant to be able to estimate how much of the food they ordered is being used. If the restaurant is wasting too much food without donating it will send them an alert as well as the local government to hold them accountable or connect them with a local food shelter. There would also be a feature for taking initial inventory when orders are placed/received either by scanning a barcode or manually entering the order into the system. 
 
+## Project Overview
+ZeroWaste is a food management solution aimed at reducing food waste in restaurants. Our solution will help restaurants be able to track their inventory, ingredients and food items to make their meals, that will then be delivered to communities in need such as: homeless shelters, food banks, and low income housing. The ultimate goal for ZeroWaste is to reduce food waste by delivering food to those in need in order to have a positive impact within the our cities of operation.
+
+The success of this project will be measured by how much food waste was prevented, the numbers of organization served, and integration into the daily operations of participating restaurants. 
+
+
 ## Roles
 
 The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
-- Project Lead:Brianna Garland 
-- Back End Developer, Database : Siddhantkumar Sunil Maske
+- Project Lead: Brianna Garland 
+- Back End Developer, Database : Siddhantkumar Sunil Maske , Femi Fagbewesa
+- Front End: Brianna Garland
+
 
 ## Communications Plan
 
