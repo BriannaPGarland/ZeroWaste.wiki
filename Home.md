@@ -77,13 +77,17 @@ The duration of this project is the length of the semester. Meaning we will have
 Describe any risks that you see for this project, and how they will be track and monitored.
 
 # Assumptions 
-## Legal and Regulatory Compliance: ZeroWaste will assume that the project will be in compliance with any laws or regulations and that we wont need to get licenses or permits to operate. 
+##### Legal and Regulatory Compliance: 
+ZeroWaste will assume that the project will be in compliance with any laws or regulations and that we wont need to get licenses or permits to operate. 
 
-## Cost Constraints: ZeroWaste will assume that all costs incurred by restaurants for using our product, food deliveries, 
+##### Cost Constraints: 
+ZeroWaste will assume that all costs incurred by restaurants for using our product, food deliveries, 
 
-## User Engagement: ZeroWaste will assume that initially, there will be few restaurants and shelter users. The initial focus of our solution will be to deliver a working prototype that can demonstrate core functionality. 
+##### User Engagement: 
+ZeroWaste will assume that initially, there will be few restaurants and shelter users. The initial focus of our solution will be to deliver a working prototype that can demonstrate core functionality. 
 
-## Data Privacy and Security: Since ZeroWaste will be focusing on the core functionality of our solution, we will assume that the data collected from the users will be small and limited in scope and will not need to have strict security measures.
+##### Data Privacy and Security: 
+Since ZeroWaste will be focusing on the core functionality of our solution, we will assume that the data collected from the users will be small and limited in scope and will not need to have strict security measures.
 
 
 
