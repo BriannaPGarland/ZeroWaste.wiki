@@ -1,10 +1,10 @@
-## Project Overview
+# Project Overview
 ZeroWaste is a food management solution aimed at reducing food waste in restaurants. Our solution will help restaurants be able to track their inventory, ingredients and food items to make their meals, that will then be delivered to communities in need such as: homeless shelters, food banks, and low income housing. The ultimate goal for ZeroWaste is to reduce food waste by delivering food to those in need in order to have a positive impact within the our cities of operation.
 
 The success of this project will be measured by how much food waste was prevented, the numbers of organization served, and integration into the daily operations of participating restaurants. 
 
 
-## Roles
+# Roles
 
 The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
@@ -18,7 +18,7 @@ The roles vary for each type of product and, for small project teams, folks will
 - Requirements Engineer: Femi Fagbewesa 
 
 
-## Communications Plan
+# Communications Plan
 
 ### Working team meetings
 These meetings form the core of the team’s collaboration and can be used for brainstorming, pair-programming, debugging, prototyping, internal reviews of each other’s work, etc.  Except for the weekly status meetings, these are done without the manager’s (the instructor) involvement.   Often it can be done by the team during the time of the scheduled class while other teams are having status meetings, but this may not be convenient if the team is a hybrid mix where some members are on campus while others are remote.   
@@ -35,7 +35,7 @@ If a problem does arise, never surprise your manager.  Schedule a meeting at his
 
 ### Status meetings (Class Updates) 
 Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
-| Status Meeting #    | Notes                                             |
+| Status Meeting number    | Notes                                             |
 |-----|-------------------------------------------------------------------|
 |  1  |                                                                   |
 |  2  |                                                                   |
@@ -52,10 +52,10 @@ Status meetings are meetings where the project manager and/or project leader rep
 | 13  |                                                                   |
 | 14  |                                                                   |
 
-## Timeline and Milestones
+# Timeline and Milestones
 
 The duration of this project is the length of the semester. Meaning we will have approximately 14 weeks to complete it. Below is a projected timeline for those 14 weeks. We only have the first few weeks at the moment but this will get updated and have a fully estimated timeline soon. 
-# Project Timeline 
+### Project Timeline 
 | Week    | Milestones to be completed                                        |
 |---------|-------------------------------------------------------------------|
 | Week 1  |                                                                   |
