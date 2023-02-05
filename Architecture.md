@@ -14,10 +14,10 @@
 
 ### Frontend Design: UI Mock-up
 
-### Database Schema
-
 ##### Link to dynamic model: 
 https://www.canva.com/design/DAFZYmFxW4s/YsednRIQp5AjBw5oWGznqA/view?mode=prototype 
+
+### Database Schema
 
 ### High-Level C4 view 
 
