@@ -3,12 +3,12 @@
 # Technology Stack 
 
 ### Frontend Tech
-##### Languages
-##### Tools  
+##### Languages:
+##### Tools:  
 
 ### Backend Tech
-##### Languages
-##### Tools  
+##### Languages:
+##### Tools:  
 
 # Solutions Design 
 
