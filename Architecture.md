@@ -28,5 +28,23 @@ https://www.canva.com/design/DAFZYmFxW4s/YsednRIQp5AjBw5oWGznqA/view?mode=protot
 ### Container view  
 
 # Non-Functional Requirements
+We believe that ZeroWaste has five important non-functional requirements that should be considered: Usability, Performance, Reliability, Compatibility, and Security.
+
+##### Usability: 
+ZeroWaste shall be user-friendly and simple to use, with a clear and intuitive interface. Our platform shall be easily understood by users of varied technical abilities, with little requirement for training.
+
+##### Performance: 
+ZeroWaste shall be responsive and fast with minimal latency or delay in processing inputs, transactions, or storage. Our platform shall be able to handle an average volume of users with minimal disruption or downtime.
+
+##### Reliability: 
+ZeroWaste shall be dependable, with little to no downtime and disruption in service. Our platform should have a robust backup to minimize the risk of data loss. We shall follow the 5 9's rule meaning that ZeroWaste will have an uptime of 99.999%. 
+
+##### Compatibility: 
+ZeroWaste shall be compatible with a range of web browsers with the ability to seamlessly run on different operating systems.
+
+##### Security: 
+ZeroWaste shall be secure, with strong preventative measures to revoke unauthorized access to sensitive information. 
+
+
 
 # Assumptions 
