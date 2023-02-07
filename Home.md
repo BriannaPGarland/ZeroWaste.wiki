@@ -111,5 +111,5 @@ Since ZeroWaste will be focusing on the core functionality of our solution, we w
 ### Level 2 - Container diagram
 ![Level 2_ Container diagram](https://user-images.githubusercontent.com/63947661/217386484-a18c6e3b-735a-471a-8a34-16a5acd49471.png)
 
-###Level 3 - Component diagram 
+### Level 3 - Component diagram 
 ![Level 3_ Component diagram (1)](https://user-images.githubusercontent.com/63947661/217386525-b82ef6ee-23ef-4f01-876f-99eb2d088f26.png)
