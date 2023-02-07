@@ -104,6 +104,9 @@ ZeroWaste will assume that initially, there will be few restaurants and shelter 
 ##### Data Privacy and Security: 
 Since ZeroWaste will be focusing on the core functionality of our solution, we will assume that the data collected from the users will be small and limited in scope and will not need to have strict security measures.
 
+# Architecture 
+### Level 1 -  System Context diagram
+![](https://drive.google.com/drive/u/1/folders/1l-L67iT32NlbE15i13xLiN-1WflBjn6H)
 
 
 
