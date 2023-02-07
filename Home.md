@@ -28,6 +28,9 @@ Whether you have your working meetings during class time or not, each team shoul
 ##### Working Team Meeting 1 
 During this meeting the team went over the process in which they will receive tasks as well as talked about and described what exactly the project would entail in order to complete the tasks due for class week 3. Went through github project board and wikki as well. 
 
+##### Working Team Meeting 2 
+During this team meeting the team went through and reviewed the progress on the UI Mock up and the Database Scheme as well as preliminary architecture designs. From there we did the planning for the rest of the work that needed to be completed before class on Wednesday. Brianna completed the UI mock up to help with the understanding of what the architecture needed to include. Femi Completed the database Schema in order to aid Siddant in the language and technologies to be included in the architecture.  
+
 ### Issues meetings 
 If a problem does arise, never surprise your manager.  Schedule a meeting at his or her earliest convenience.  This section describes how alerts will arise and the governance of when to trigger an alert – usually after a discussion at a working team meeting.
 
@@ -37,7 +40,7 @@ If a problem does arise, never surprise your manager.  Schedule a meeting at his
 Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
 | Status Meeting number    | Notes                                             |
 |-----|-------------------------------------------------------------------|
-|  1  |                                                                   |
+|  1  | Initial Ideas for the project went well, need to narrow down the scope. Team met after to discuss tasks to be completed before working meeting on sunday. UI Mock up, Database Schema, and Architecture to be completed.                                           |
 |  2  |                                                                   |
 |  3  |                                                                   |
 |  4  |                                                                   |
