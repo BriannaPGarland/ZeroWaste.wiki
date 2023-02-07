@@ -30,20 +30,20 @@ https://www.canva.com/design/DAFZYmFxW4s/YsednRIQp5AjBw5oWGznqA/view?mode=protot
 # Non-Functional Requirements
 We believe that ZeroWaste has five important non-functional requirements that should be considered: Usability, Performance, Reliability, Compatibility, and Security.
 
-##### Usability: 
+#### Usability: 
 ZeroWaste shall be user-friendly and simple to use, with a clear and intuitive interface. Our platform shall be easily understood by users of varied technical abilities, with little requirement for training.
 
-##### Performance: 
-ZeroWaste shall be responsive and fast with minimal latency or delay in processing inputs, transactions, or storage. Our platform shall be able to handle an average volume of users with minimal disruption or downtime.
+#### Performance: 
+ZeroWaste shall handle inputs, transactions, and storage quickly and with no latency or delay. Our platform must be able to support an average number of users without experiencing significant downtime.
 
-##### Reliability: 
-ZeroWaste shall be dependable, with little to no downtime and disruption in service. Our platform should have a robust backup to minimize the risk of data loss. We shall follow the 5 9's rule meaning that ZeroWaste will have an uptime of 99.999%. 
+#### Reliability: 
+ZeroWaste shall be reliable, with little to no downtime and disruption in service. To mitigate the risk of data loss, our solution will have a robust backup solution in place. We shall adhere to the 5 9's rule which guarantees that ZeroWaste will have an uptime of 99.999%. 
 
-##### Compatibility: 
-ZeroWaste shall be compatible with a range of web browsers with the ability to seamlessly run on different operating systems.
+#### Compatibility: 
+ZeroWaste shall be able to be run seamlessly on a variety of web browsers and across many operating systems.
 
-##### Security: 
-ZeroWaste shall be secure, with strong preventative measures to revoke unauthorized access to sensitive information. 
+#### Security: 
+ZeroWaste shall be secure, with strong preventative measures to revoke unauthorized access to sensitive user information. 
 
 
 
