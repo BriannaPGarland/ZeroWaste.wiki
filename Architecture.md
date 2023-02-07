@@ -7,8 +7,10 @@ ZeroWaste will be hosted in the cloud (AWS), providing for secure and dependable
 # Technology Stack 
 
 ### Frontend Tech
-##### Languages: Html, javascript, css, React.js 
-##### Tools: Visual Studio, React Framework, Canva (Mock Up) 
+##### Languages: 
+Html, javascript, css, React.js 
+##### Tools: 
+Visual Studio, React Framework, Canva (Mock Up) 
 
 
 ### Backend Tech
