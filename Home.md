@@ -106,7 +106,7 @@ Since ZeroWaste will be focusing on the core functionality of our solution, we w
 
 # Architecture 
 ### Level 1 -  System Context diagram
-![](https://drive.google.com/drive/u/1/folders/1l-L67iT32NlbE15i13xLiN-1WflBjn6H)
+![Image](https://drive.google.com/drive/u/1/folders/1l-L67iT32NlbE15i13xLiN-1WflBjn6H)
 
 
 
