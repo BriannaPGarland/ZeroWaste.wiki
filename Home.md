@@ -106,8 +106,10 @@ Since ZeroWaste will be focusing on the core functionality of our solution, we w
 
 # Architecture 
 ### Level 1 -  System Context diagram
-![Image](https://drive.google.com/drive/u/1/folders/1l-L67iT32NlbE15i13xLiN-1WflBjn6H)
+![Level 1 System Context diagram](https://user-images.githubusercontent.com/63947661/217386426-aa61784c-7438-49cd-8eaf-5c1de9864293.png)
 
+### Level 2 - Container diagram
+![Level 2_ Container diagram](https://user-images.githubusercontent.com/63947661/217386484-a18c6e3b-735a-471a-8a34-16a5acd49471.png)
 
-
-
+Level 3 - Component diagram 
+![Level 3_ Component diagram (1)](https://user-images.githubusercontent.com/63947661/217386525-b82ef6ee-23ef-4f01-876f-99eb2d088f26.png)
