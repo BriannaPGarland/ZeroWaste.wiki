@@ -53,3 +53,14 @@ ZeroWaste shall be secure, with strong preventative measures to revoke unauthori
 
 
 # Assumptions 
+1. Scalability: An assumption that the platform can successfully and efficiently handle a growing number of users and data.
+
+2. Security: Assumption that the platform will be safe and secure and guard user data, including login details and information about food surplus.
+
+3. User Experience: It is assumed that the platform will include an easy-to-use interface that will make it convenient for both eateries and recipients to use.
+
+4. Performance: The assumption that the platform will react swiftly and effectively, giving users immediate outcomes they can trust.
+
+5. Data Integrity: It is assumed that the platform will accurately handle and maintain data on food surplus and expiration dates, ensuring that the data is reliable and consistent across time.
+
+6. Integration with other technologies: The platform's ability to interact with other technologies, including nutrition websites, to offer more features.
