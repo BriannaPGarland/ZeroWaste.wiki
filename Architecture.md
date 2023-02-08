@@ -15,9 +15,9 @@ Visual Studio, React Framework, Canva (Mock Up)
 
 ### Backend Tech
 ##### Languages:
-SQL
+SQL, Node.js
 ##### Tools:
-Visual Studio, MongoDB Compass
+MySQL Server, MongoDB Compass
 
 # Solutions Design 
 
