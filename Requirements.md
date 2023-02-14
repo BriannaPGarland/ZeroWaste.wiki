@@ -1,4 +1,4 @@
-# Overarching Requirements for the ZeroWaste Project
+## Overarching Requirements for the ZeroWaste Project
 * The Software must function as an inventory tracking system that alerts its users when items they have inventories that they will soon turn to waste
 * The Software must create a platform in which restaurants have the opportunity to donate the excess & make it easy
 * The Software must have an algorithm for expiration & product usage tracking
