@@ -9,12 +9,12 @@ The success of this project will be measured by how much food waste was prevente
 The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
 - Project Lead/Project Manager: Brianna Garland 
-- Backend Developers: Siddhantkumar Sunil Maske , Femi Fagbewesa, Shivrank Srivastava
-- Frontend Developers: Brianna Garland & Shivrank Srivastava
+- Backend Developers: Siddhantkumar Sunil Maske , Femi Fagbewesa, Shivank Srivastava
+- Frontend Developers: Brianna Garland & Shivank Srivastava
 - DevOps lead: Brianna Garland & Femi Fagbewesa
 - Test Lead: Femi Fagbewesa
 - UX Designer: Brianna Garland 
-- Risk Management: Shivrank Srivastava & Siddhantkumar Sunil Maske
+- Risk Management: Shivank Srivastava & Siddhantkumar Sunil Maske
 - Requirements Engineer: Femi Fagbewesa 
 
 
@@ -79,17 +79,17 @@ The duration of this project is the length of the semester. Meaning we will have
 # Risks
 There are several risks associated with developing and implementing ZeroWaste:
 
-1. Technical issues: The system may face technical issues such as software bugs, compatibility issues with hardware or software, data loss, or security breaches, which can negatively impact the functioning of the system.
+##### Technical issues: The system may face technical issues such as software bugs, compatibility issues with hardware or software, data loss, or security breaches, which can negatively impact the functioning of the system.
 
-2. User adoption: Restaurants and food service businesses may not fully embrace the system, or may not know how to use it effectively, which can result in incorrect data and decreased efficiency.
+##### User adoption: Restaurants and food service businesses may not fully embrace the system, or may not know how to use it effectively, which can result in incorrect data and decreased efficiency.
 
-3. Data accuracy: The system relies on accurate data input, and manual errors or mistakes can lead to incorrect inventory levels and waste estimations.
+##### Data accuracy: The system relies on accurate data input, and manual errors or mistakes can lead to incorrect inventory levels and waste estimations.
 
-4. Integration with existing systems: If the food inventory management system needs to be integrated with other existing systems, it could cause compatibility issues, data loss, or operational problems.
+##### Integration with existing systems: If the food inventory management system needs to be integrated with other existing systems, it could cause compatibility issues, data loss, or operational problems.
 
-5. Cost: The development and implementation of the system can be costly, and ongoing maintenance and updates can also add to the expenses.
+##### Cost: The development and implementation of the system can be costly, and ongoing maintenance and updates can also add to the expenses.
 
-6. Regulation and compliance: The system may need to comply with various regulations and industry standards, which can be a challenge to implement and enforce.
+##### Regulation and compliance: The system may need to comply with various regulations and industry standards, which can be a challenge to implement and enforce.
 
 # Assumptions 
 ##### Legal and Regulatory Compliance: 
