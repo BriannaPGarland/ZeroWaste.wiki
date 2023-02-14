@@ -73,5 +73,5 @@
    * Notifications of waste 
 * Donate Page & features (also on home page) 
   * Send emails to places with what food has been selected with the predetermined email
-*Analytics Page 
+* Analytics Page 
    * Use all of the data we are collecting and put the analysis of it in a digestible format for the user 
