@@ -57,3 +57,21 @@
 * On the analytics page the user should be able to able to select a food, see how much you typically order, versus how much you typically use 
 * On the analytics page the user should be able to see How many people helped based on food donated. 
 * On the analytics page the user should be able to see which recipes are leading to the most waste
+
+
+## 5 Milestones
+* Getting the inventory feature working (front & Backend features) *Home Page & Login
+   * Add items, 
+   * Displaying items added on the screen  
+   * Login System → User accounts  
+* Recipe Page & Features
+   * Adding recipes
+   * Recipe daily calculation 
+   * Low inventory alerts 
+   * Expiration Date Functionality 
+   * Displaying what is going to expire first, 
+   * Notifications of waste 
+* Donate Page & features (also on home page) 
+  * Send emails to places with what food has been selected with the predetermined email
+Analytics Page 
+   * Use all of the data we are collecting and put the analysis of it in a digestible format for the user 
