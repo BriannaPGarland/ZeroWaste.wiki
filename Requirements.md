@@ -68,7 +68,7 @@
    * Adding recipes
    * Recipe daily calculation 
    * Low inventory alerts 
-   * Expiration Date Functionality 
+* Expiration Date Functionality 
    * Displaying what is going to expire first, 
    * Notifications of waste 
 * Donate Page & features (also on home page) 
