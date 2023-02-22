@@ -21,7 +21,7 @@
 | ... | ✅ | 100% |
 
 
-## Current Project Status Summary:   **GREEN** / AMBER / RED
+## Current Project Status Summary:    AMBER 
 
 We are very close to the completion of all of the tasks for sprint 1 at the midway point and are even beginning to work on sprint 2 tasks
 
@@ -36,9 +36,9 @@ We have the full home page frontend completed we just need to make it functional
 
 ## Individual Team Member Status:
 
-* **Bri**: Working on the expense report feature. Writing unit testing.
+* **Bri**: Finished all of sprint 1 frontend features.
     
-  **Next week:** Deploy the expense report and write automated testing.
+  **Next week:** work to help others with development, set sprint 2 tasks, begin working on sprint 2 tasks
 
 * **Femi**: Bug solving and writing unit test.
 
