@@ -1,6 +1,6 @@
-# Project {NAME-OF-PROJECT} Status Update
-## {MID} or {END} of Sprint X
-## Date:  2022-MM-DD - 2022-MM-DD
+# Project ZeroWaste Status Update
+## {MID} of Sprint 1
+## Date:  2023-02-15 - 2023-02-22
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
