@@ -40,9 +40,9 @@ We have the full home page frontend completed we just need to make it functional
     
   **Next week:** work to help others with development, set sprint 2 tasks, begin working on sprint 2 tasks
 
-* **Femi**: Bug solving and writing unit test.
+* **Femi**: Finished setting up mongoDB for all Objects
 
-  **Next week:** Continue Writing unit tests and Bug fixing.
+  **Next week:** Creating Database functions to edit, insert, and remove objects in all collections.
 
 * **Siddant**: Worked on the Enhancing the product detail gathering.
 
