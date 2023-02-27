@@ -14,31 +14,45 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Implementation Frontend of Home Page | 🔶 | 80%  |
-| Sign Up / Sign In | 🔶 | 40% |
+| Implementation Frontend of Home Page | 🔶 | 95%  |
+| Sign Up / Sign In | ✅ | 100% |
 | Setting up database for food items | ✅ | 100% |
-| Make database functional with the front end | 🔶 |0% |
+| Make database functional with the front end | ✅ |100% |
+|Integration of frontend & Backend for Home Page Functions |🔶 | 95%|
+
+|Implementation Frontend of Recipe Page|⛔️ | 0%|
+|Backend Recipe Algorithms for ingredient reduction|⛔️ |0%|
+|Integration of frontend & Backend for Recipe Page Functions |⛔️ |0%|
+|Frontend Implementation of Donation Page| ⛔️ |0%|
+|Backend process to email shelters for donation opportunities| ⛔️ |0%|
+|Backend process for accounting for food that has been donated| ⛔️ | 0%|
+|Backend process for storing donation information| ⛔️ |0%|
+|Integration of frontend & Backend for Donation Page Functions |⛔️ |0%|
+|Frontend Implementation of Analytics Page| ⛔️ |0%|
+|Backend sending information to frontend of analytics page|⛔️ |0%|
+|Integration of frontend & Backend for Analytics Page Functions |⛔️ |0%|
 | ... | ✅ | 100% |
 
 
 ## Current Project Status Summary:    Green 
 
-We are very close to the completion of all of the tasks for sprint 1 at the midway point and are even beginning to work on sprint 2 tasks
+Our team has completed everything we set out to do during sprint 1. We have all of the features of the home page working aside from anything dealing with expiration date features which we have already planned to work on during different sprints.
 
 ## Team Status Summary:
-We have the full home page frontend completed we just need to make it functional with the backend of the database to have the features be dynamic 
+We are very much so on schedule. We were able to get the frontend and backend features developed fully. We were also able to integrate the two sides to be able to make the home page functional. We have also already met to plan work for sprint 2. We have all of the tasks and work assigned and ready to hit the ground running on Wednesday. 
 
 ## Team Goals for the upcoming week: 
-- Make the home page dynamic 
-- Get login working the rest of the way 
+- Get the front end implemented for the Recipe Page
+- Make backend functions for getting and adding recipes and ingredients 
+- In the second half of the sprint, integrate the front and back end so that the recipe page is functional 
 
 
 
 ## Individual Team Member Status:
 
-* **Bri**: Finished all of sprint 1 frontend features.
+* **Bri**: Worked together with teammates to aid in the integration of frontend and backend, planned tasks and assigned work for sprint 2, updated status meetings pages, 
     
-  **Next week:** work to help others with development, set sprint 2 tasks, begin working on sprint 2 tasks
+  **Next week:** Complete all of my front end tasks so that other teammates are not held up on not having the interface to interact with
 
 * **Femi**: Finished setting up mongoDB for all Objects
 
@@ -61,6 +75,7 @@ Description of activities in the past week and who was involved
 
 * Working group meeting (ALL) 02/15/23
 * Frontend Sync up  (Bri & Shivank) 02/19/23
+* Working group meeting (Shivank, Femi, Siddant) 2/28/23
 
 ## Team Project Decisions:
 * No changes since last week
