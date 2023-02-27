@@ -18,19 +18,18 @@
 | Sign Up / Sign In | ✅ | 100% |
 | Setting up database for food items | ✅ | 100% |
 | Make database functional with the front end | ✅ |100% |
-|Integration of frontend & Backend for Home Page Functions |🔶 | 95%|
-
-|Implementation Frontend of Recipe Page|⛔️ | 0%|
-|Backend Recipe Algorithms for ingredient reduction|⛔️ |0%|
-|Integration of frontend & Backend for Recipe Page Functions |⛔️ |0%|
-|Frontend Implementation of Donation Page| ⛔️ |0%|
-|Backend process to email shelters for donation opportunities| ⛔️ |0%|
-|Backend process for accounting for food that has been donated| ⛔️ | 0%|
-|Backend process for storing donation information| ⛔️ |0%|
-|Integration of frontend & Backend for Donation Page Functions |⛔️ |0%|
-|Frontend Implementation of Analytics Page| ⛔️ |0%|
-|Backend sending information to frontend of analytics page|⛔️ |0%|
-|Integration of frontend & Backend for Analytics Page Functions |⛔️ |0%|
+| Integration of frontend & Backend for Home Page Functions |🔶 | 95%|
+| Implementation Frontend of Recipe Page|⛔️ | 0%|
+| Backend Recipe Algorithms for ingredient reduction|⛔️ |0%|
+| Integration of frontend & Backend for Recipe Page Functions |⛔️ |0%|
+| Frontend Implementation of Donation Page| ⛔️ |0%|
+| Backend process to email shelters for donation opportunities| ⛔️ |0%|
+| Backend process for accounting for food that has been donated| ⛔️ | 0%|
+| Backend process for storing donation information| ⛔️ |0%|
+| Integration of frontend & Backend for Donation Page Functions |⛔️ |0%|
+| Frontend Implementation of Analytics Page| ⛔️ |0%|
+| Backend sending information to frontend of analytics page|⛔️ |0%|
+| Integration of frontend & Backend for Analytics Page Functions |⛔️ |0%|
 | ... | ✅ | 100% |
 
 
