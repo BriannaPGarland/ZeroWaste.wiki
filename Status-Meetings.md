@@ -21,7 +21,7 @@
 | ... | ✅ | 100% |
 
 
-## Current Project Status Summary:    AMBER 
+## Current Project Status Summary:    Green 
 
 We are very close to the completion of all of the tasks for sprint 1 at the midway point and are even beginning to work on sprint 2 tasks
 
