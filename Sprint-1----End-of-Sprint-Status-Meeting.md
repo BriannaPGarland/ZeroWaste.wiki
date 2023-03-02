@@ -17,7 +17,7 @@
 | Implementation Frontend of Home Page | 🔶 | 95%  |
 | Sign Up / Sign In | ✅ | 100% |
 | Setting up database for food items | ✅ | 100% |
-| Make database functional with the front end | ✅ |100% |
+| Make database functional with the front end | 🔶 |60% |
 | Integration of frontend & Backend for Home Page Functions |🔶 | 95%|
 | Implementation Frontend of Recipe Page|⛔️ | 0%|
 | Backend Recipe Algorithms for ingredient reduction|⛔️ |0%|
