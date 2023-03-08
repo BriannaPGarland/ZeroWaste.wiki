@@ -53,9 +53,9 @@ Our team has worked together to get completed the things we set out to do first 
     
   **Next week:** Finish the frontend development for the recipe page and begin planning for sprint 3 
 
-* **Femi**: 
+* **Femi**: I was able to complete my finish first and bring the databases to mongo atlas. I started working on creating testing for this week and finished but ran into many problems with .env and circleCI for testing to the point where it drove me insane.
 
-  **Next week:** 
+  **Next week:** Going to pivot and work on The creating Users database stuff and then try to complete some other restaurant functions that have to deal with updating the inventory on a day by day depending on the recipes.
 
 * **Siddant**: 
 
