@@ -61,9 +61,9 @@ Our team has worked together to get completed the things we set out to do first 
 
   **Next week:**  
 
-* **Shivank**:
+* **Shivank**: I am working on complete first in sprint 2.
 
-  **Next week:** 
+  **Next week:** Will finish the sprint 2 tasks
 
 
 ## Past week team activities:
