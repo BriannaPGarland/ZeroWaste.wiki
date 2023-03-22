@@ -50,9 +50,9 @@ Our team has worked together to get completed the things we set out to do first 
     
   **Next week:** Finish the frontend development for the donation page and work more on the account and settings pages 
 
-* **Femi**: 
+* **Femi**: Added Users DB collection and worked on testing a notification API so we can notify users whenever it's necessary via email/phone number.
 
-  **Next week:** 
+  **Next week:** Hopefully finish the restaurant backend functions for updating ingredients based on recipes, try to look into setting up hosting our application on mongo, and fixing our CircleCI automation testing!
 
 * **Siddant**: I was able to create database functions for recipes. I have to fix how to enter date in proper format since it will be used to calculate expiry of the items. Back end server is also created.
 
