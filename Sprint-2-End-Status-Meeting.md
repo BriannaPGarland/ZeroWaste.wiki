@@ -16,11 +16,11 @@
 | Implementation Frontend of Home Page | 🔶 | 95%  |
 | Sign Up / Sign In | ✅ | 100% |
 | Setting up database for food items | ✅ | 100% |
-| Make database functional with the front end |  ✅ |100% |
+| Make database functional with the front end |  🔶  |80% |
 | Integration of frontend & Backend for Home Page Functions |🔶 | 95%|
 | Implementation Frontend of Recipe Page|🔶 | 90%|
 | Backend Recipe Algorithms for ingredient reduction|🔶  |60%|
-| Integration of frontend & Backend for Recipe Page Functions |🔶  |95%|
+| Integration of frontend & Backend for Recipe Page Functions |🔶  |85%|
 | Frontend Implementation of Donation Page| ⛔️ |0%|
 | Backend process to email shelters for donation opportunities| ⛔️ |0%|
 | Backend process for accounting for food that has been donated| ⛔️ | 0%|
