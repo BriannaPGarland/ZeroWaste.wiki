@@ -54,9 +54,9 @@ Our team has worked together to get completed the things we set out to do first 
 
   **Next week:** 
 
-* **Siddant**: 
+* **Siddant**: I was able to create database functions for recipes. I have to fix how to enter date in proper format since it will be used to calculate expiry of the items. Back end server is also created.
 
-  **Next week:**  
+  **Next week:**  I will finish database functions and create the server controller which will connect the front end and the ancl end server. 
 
 * **Shivank**:  I have made carousel for landing page just the css is messing things up so have taken it down, I also implemented a module that displays the error at the login and signup page, I have also created the footer which I need to fix a bit.  
 
