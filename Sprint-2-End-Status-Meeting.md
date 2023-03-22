@@ -58,9 +58,9 @@ Our team has worked together to get completed the things we set out to do first 
 
   **Next week:**  
 
-* **Shivank**:  
+* **Shivank**:  I have made carousel for landing page just the css is messing things up so have taken it down, I also implemented a module that displays the error at the login and signup page, I have also created the footer which I need to fix a bit.  
 
-  **Next week:** 
+  **Next week:**  I have to call all the data from backend and display it on frontend and there few minor things such as the css and implementing the carousel and the footer and hiding the navbar from landing page 
 
 
 ## Past week team activities:
