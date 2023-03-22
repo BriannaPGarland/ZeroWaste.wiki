@@ -59,7 +59,8 @@ Our team has worked together to get completed the things we set out to do first 
 
 * **Siddant**: 
 
-  **Next week:**  
+  **Next week:**  I am working on sprint 2 tasks and creating functions to add items to the database
+ **Next week:** Will finish the sprint 2 tasks and create server controller. 
 
 * **Shivank**: I am working on complete first in sprint 2.
 
