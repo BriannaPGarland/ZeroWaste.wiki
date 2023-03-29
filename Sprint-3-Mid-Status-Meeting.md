@@ -60,9 +60,9 @@ Our team has worked together to get completed the things we set out to do first 
 
  **Next week:** 
 
-* **Shivank**: 
+* **Shivank**: I fixed the carousel that was messing with the CSS and also fixed the sign-out functionality which was just taking us to the landing page instead of signing out from firebase. I also started working on the middleware to assign authenticated routes to the users to see their specific data.
 
-  **Next week:** 
+  **Next week:** Once the middleware is complete I will pull the data from backend to display on the frontend.
 
 
 ## Past week team activities:
