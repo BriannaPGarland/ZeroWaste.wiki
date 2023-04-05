@@ -54,7 +54,7 @@ Our team has worked together to get completed the things we set out to do first 
 
 * **Siddant**: Setup Backend server. Refactor code for future development. 
 
- **Next week:** Connect front end and back end
+  **Next week:** Connect front end and back end
 
 * **Shivank**: I fixed the carousel that was messing with the CSS and also fixed the sign-out functionality which was just taking us to the landing page instead of signing out from firebase. I also started working on the middleware to assign authenticated routes to the users to see their specific data.
 
