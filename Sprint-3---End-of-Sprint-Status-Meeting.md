@@ -59,7 +59,7 @@ Our team has worked together to get completed the things we set out to do first 
 
 * **Shivank**: I added the authenticated routes to all pages using jwt and also create the delete and the edit functionality on the recipe page using axios call delete and put method. 
   
-   **Next week:** Display all the user data and finish on the front end so that the project is ready. 
+   **Next week:** Display all the user data and finish the front end so that the project is ready. 
 
 
 ## Past week team activities:
