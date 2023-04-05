@@ -52,8 +52,8 @@ Our team has worked together to get completed the things we set out to do first 
     
   **Next week:** Finish the frontend development for the donation page as we were a little held up with a merge issue 
 
-* **Femi**:
-  **Next week:**
+* **Femi**: Finally got CircleCI working on my fork!
+  **Next week:** Create multiple Different Notification Types, Finishing touches on shelf_life algo
 
 * **Siddant**: Setup Backend server. Refactor code for future development. 
 
