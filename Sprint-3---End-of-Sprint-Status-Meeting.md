@@ -53,9 +53,9 @@ Our team has worked together to get completed the things we set out to do first 
  
   **Next week:** Create multiple Different Notification Types, Finishing touches on shelf_life algo
 
-* **Siddant**: Setup Backend server. Refactor code for future development. 
+* **Siddant**: Setup Backend server. Refactor code for future development. Connected front end and back end. Add recipe form works. 
 
-  **Next week:** Connect front end and back end
+  **Next week:** Refactor code and add shelf life attribute to database. Add recipe under specific restaurants under database. 
 
 * **Shivank**: I added the authenticated routes to all pages using jwt and also create the delete and the edit functionality on the recipe page using axios call delete and put method. 
   
