@@ -46,9 +46,9 @@ Our team has worked together to get completed the things we set out to do first 
     
   **Next week:** I plan to finish the account and settings page and help where is needed for the last few items needed for completion 
 
-* **Femi**: Finally got CircleCI working on my fork!
+* **Femi**: Refactored restaurantlib.js, added an algo to account for low items thresholds, Notifications now alert users/restuarants for low/expired food items, created validation schema for restaurants/users, working on creating a new database and pushing basic ingredients to it.
  
-  **Next week:** Create multiple Different Notification Types, Finishing touches on shelf_life algo
+  **Next week:** Finish database for ingredients, Add Circle CI testing for all major functions, search for items??, etc.
 
 * **Siddant**: Setup Backend server. Refactor code for future development. Connected front end and back end. Add recipe form works. 
 
