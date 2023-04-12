@@ -23,31 +23,28 @@
 | Backend Recipe Algorithms for ingredient reduction|🔶  |80%|
 | Integration of frontend & Backend for Recipe Page Functions |🔶  |80%|
 | Frontend Implementation of Donation Page|🔶|80%|
-| Backend process to email shelters for donation opportunities| 🔶 |40%|
+| Backend process to email shelters for donation opportunities| ✅  |98%|
 | Backend process for accounting for food that has been donated| 🔶| 10%|
 | Backend process for storing donation information| 🔶 |20%|
-| Integration of frontend & Backend for Donation Page Functions |🔶|50%|
-| Frontend Implementation of Analytics Page| ⛔️ |0%|
-| Backend sending information to frontend of analytics page|⛔️ |0%|
-| Integration of frontend & Backend for Analytics Page Functions |⛔️ |0%|
+| Integration of frontend & Backend for Donation Page Functions |🔶|80%|
 | ... | ✅ | 100% |
 
 
 ## Current Project Status Summary:    Green 
 
 ### Team Status Summary:
-Our team has worked together to get completed the things we set out to do first during this sprint. We had some merge issues that set us back a little from the progress we would have liked to complete but were able to get some other house keeping elements accomplished. We also used a code editor to help refactor the code 
+Our team has worked together to get completed the things we set out to do first during this sprint. This week our team took time to do a little adjustment to our scope of work to adjust towards the end of the semester. We also made major progress with authenticated routes, login and the donation page 
 
 ## Team Goals for the upcoming week: 
-- get the rest of the donation page developed
-- Get the backend Fully showing the inventory/recipe/donation information 
-- start work on analytics page 
+- Working towards the remaining goals for the project
+- Getting the Website Deployed
+- Getting more Robust Testing 
 
 ## Individual Team Member Status:
 
-* **Bri**: This week I worked on fixing the merge issues, I was able to implement the google map API on the donations page and am working to add markers for local shelters, I redesigned and fixed several CSS issues 
+* **Bri**: This week I finalized the frontend features within the donations page as well as started adding items to the account page and settings pages. I also rescoped and organized our project board 
     
-  **Next week:** I will begin developing the analytics frontend as well as continuing to fix the donations page 
+  **Next week:** I plan to finish the account and settings page and help where is needed for the last few items needed for completion 
 
 * **Femi**: Finally got CircleCI working on my fork!
  
